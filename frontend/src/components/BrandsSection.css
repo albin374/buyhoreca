@@ -1,0 +1,120 @@
+.brands-section {
+  width: 100%;
+  max-width: 1460px;
+  margin: 0 auto;
+  padding: 12px 20px 64px;
+  box-sizing: border-box;
+}
+
+.brands-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.brands-heading {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #0b6b42;
+}
+
+.brands-subheading {
+  margin: 4px 0 0;
+  font-size: 13.5px;
+  color: #6b7280;
+}
+
+.brands-view-all {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #0e8a5e;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.15s ease;
+}
+
+.brands-view-all:hover {
+  color: #096946;
+}
+
+.brands-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 14px;
+}
+
+.brand-card {
+  height: 98px;
+  padding: 16px 20px;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.brand-card:hover {
+  border-color: #0e8a5e;
+  box-shadow: 0 10px 24px rgba(17, 24, 39, 0.07);
+  transform: translateY(-2px);
+}
+
+.brand-card-img {
+  max-width: 100%;
+  max-height: 54px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  transition: transform 0.2s ease;
+}
+
+.brand-card:hover .brand-card-img {
+  transform: scale(1.04);
+}
+
+.brand-card-fallback {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #374151;
+  text-align: center;
+  letter-spacing: -0.01em;
+}
+
+@media (max-width: 1080px) {
+  .brands-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .brands-section {
+    padding: 8px 12px 44px;
+  }
+
+  .brands-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+  }
+
+  .brand-card {
+    height: 84px;
+    padding: 12px 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .brands-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

@@ -1,0 +1,355 @@
+{
+  "admins": [
+    {
+      "id": "adm-1",
+      "name": "BuyHoReCa Admin",
+      "email": "admin@buyhoreca.com",
+      "role": "superadmin",
+      "passwordHash": "b03c324a9e04d9ab4329675ba0555cee:76a8a509e5a0b11ad0ff4dc63bd4a21536916ccf0cdc1c7875f04c55f0cf4fa340322bbe54fd780d4f1d318c6dddd970dd014599eaca49dab51cd26eadebdfb8",
+      "createdAt": "2026-12-18T11:55:53.185Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "TABLE TOP",
+      "nameAr": "مستلزمات الطاولة",
+      "slug": "table-top",
+      "image": "/images/Speckled Ceramic Dinnerware Tabletop Display.png",
+      "subcategories": [
+        "FLATWARE",
+        "GLASS WARE",
+        "CROCKERY",
+        "SALT & PEPPER",
+        "CONDIMENT ORGANIZER"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "KITCHEN TOOL",
+      "nameAr": "أدوات المطبخ",
+      "slug": "kitchen-tool",
+      "image": "/images/Modern Kitchen Tools Still Life.png",
+      "subcategories": [
+        "KITCHEN CUTLERY",
+        "KITCHEN HAND TOOL",
+        "PREPARATION TOOL",
+        "FOOD STORAGE",
+        "GN-PANS",
+        "POLYPANS"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "KITCHEN EQUIPMENTS",
+      "nameAr": "معدات المطبخ",
+      "slug": "kitchen-equipments",
+      "image": "/images/categories/Modern Kitchen Appliance Showcase.png",
+      "subcategories": [
+        "COOKING EQUIPMENT",
+        "REFRIGERATION",
+        "FOOD PREP",
+        "DISHWASHING"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "BUFFET",
+      "nameAr": "البوفيه",
+      "slug": "buffet",
+      "image": "/images/categories/Elegant Stainless Steel Buffet Display.png",
+      "subcategories": [
+        "CHAFING DISHES & FOOD WARMERS",
+        "COLD DISPLAYS & BOWLS",
+        "SERVING TRAYS, PLATTERS & BOWLS",
+        "BEVERAGE DISPENSERS",
+        "BUFFET RISERS & DISPLAYS",
+        "SERVING UTENSILS",
+        "CARVING STATIONS & HEAT LAMPS"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "PIZZA",
+      "nameAr": "البيتزا",
+      "slug": "pizza",
+      "image": "/images/categories/Artisanal Pizza Kitchen in Warm Light.png",
+      "subcategories": [
+        "PIZZA PEELS",
+        "BAKING SURFACES",
+        "CUTTING & SLICING TOOLS",
+        "DOUGH PREP TOOLS",
+        "OVEN ACCESSORIES & MAINTENANCE",
+        "SERVING & TOPPING TOOLS",
+        "DELIVERY & STORAGE"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "COFFEE",
+      "nameAr": "القهوة",
+      "slug": "coffee",
+      "image": "/images/categories/Artisanal Coffee Bar Setup.png",
+      "subcategories": [
+        "ESPRESSO TOOLS & ACCESSORIES",
+        "BREWING EQUIPMENT",
+        "GRINDERS AND MAINTENANCE",
+        "BARISTA GEAR AND SERVING"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "BAKING",
+      "nameAr": "المخبوزات",
+      "slug": "baking",
+      "image": "/images/categories/Professional Baking Station with Muffins.png",
+      "subcategories": [
+        "BAKEWARE & MOLDS",
+        "BAKING TOOLS & UTENSILS",
+        "COMMERCIAL EQUIPMENT",
+        "DECORATING SUPPLIES",
+        "INGREDIENTS & RAW MATERIALS",
+        "PACKAGING & PAPER GOODS"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "PRECISION TOOL",
+      "nameAr": "الأدوات الدقيقة",
+      "slug": "precision-tool",
+      "image": "/images/categories/Precision Tools Calibration Workbench.png",
+      "subcategories": [
+        "MEASUREMENT",
+        "CUTTING & PREP TOOL",
+        "TEMPERATURE & COOKING CONTROL",
+        "SPECIALIZED TECHNIQUE TOOLS",
+        "TOOLS FOR CHEFS"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "HOTEL",
+      "nameAr": "الفنادق",
+      "slug": "hotel",
+      "image": "/images/categories/Luxurious Modern Hotel Bedroom.png",
+      "subcategories": [
+        "BED & BATH LINENS",
+        "AMENITIES",
+        "ESSENTIALS & ELECTRONICS",
+        "HOUSEKEEPING & CLEANING EQUIPMENT",
+        "FOOD & BEVERAGE (F&B) SUPPLIES",
+        "FRONT OFFICE & GUEST SERVICES",
+        "UNIFORMS & STAFF SUPPLIES"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "HYGIENE",
+      "nameAr": "النظافة والتعقيم",
+      "slug": "hygiene",
+      "image": "/images/categories/Commercial Restroom Cleaning Essentials.png",
+      "subcategories": [
+        "PERSONAL HYGIENE & CARE PRODUCTS",
+        "SURFACE DISINFECTANTS & SANITIZERS",
+        "CLEANING TOOLS & EQUIPMENT",
+        "PROTECTIVE EQUIPMENT",
+        "WASHROOM & FACILITY"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "bs-1",
+      "name": "Commercial Convection Oven 4-Tray Digital",
+      "nameAr": "فرن حراري تجاري رقمي 4 صواني",
+      "category": "Kitchen Equipment",
+      "sku": "KE-4021",
+      "price": 3450,
+      "oldPrice": 3890,
+      "stock": 18,
+      "badge": "Best Seller",
+      "isBestSeller": true,
+      "image": "/images/categories/Modern Kitchen Appliance Showcase.png"
+    },
+    {
+      "id": "bs-2",
+      "name": "Speckled Stoneware Dinner Plate Set (12 Pcs)",
+      "nameAr": "طقم أطباق عشاء خزفية مرقطة (12 قطعة)",
+      "category": "Tabletop",
+      "sku": "TT-1184",
+      "price": 420,
+      "oldPrice": 495,
+      "stock": 64,
+      "badge": "Top Rated",
+      "isBestSeller": true,
+      "image": "/images/Speckled Ceramic Dinnerware Tabletop Display.png"
+    },
+    {
+      "id": "bs-3",
+      "name": "Roll-Top Stainless Steel Chafing Dish 9L",
+      "nameAr": "سخان بوفيه ستانلس ستيل بغطاء دوار 9 لتر",
+      "category": "Buffetware",
+      "sku": "BF-3092",
+      "price": 680,
+      "oldPrice": null,
+      "stock": 42,
+      "badge": "Best Seller",
+      "isBestSeller": true,
+      "image": "/images/categories/Elegant Stainless Steel Buffet Display.png"
+    },
+    {
+      "id": "bs-4",
+      "name": "Dual-Group Espresso Machine Pro Barista",
+      "nameAr": "ماكينة إسبريسو احترافية بمجموعتين للباريستا",
+      "category": "Coffee",
+      "sku": "CF-8810",
+      "price": 8950,
+      "oldPrice": 9600,
+      "stock": 7,
+      "badge": "Pro Choice",
+      "isBestSeller": true,
+      "image": "/images/categories/Artisanal Coffee Bar Setup.png"
+    }
+  ],
+  "brands": [
+    {
+      "id": "br-1",
+      "name": "Borgonovo",
+      "logo": "/images/Brands/borgonovo_blogo.avif",
+      "active": true
+    },
+    {
+      "id": "br-2",
+      "name": "Bunn",
+      "logo": "/images/Brands/brand-bunn-logo.avif",
+      "active": true
+    },
+    {
+      "id": "br-3",
+      "name": "Cal-Mil",
+      "logo": "/images/Brands/CAL_MIL_Red_Badge_Logo.avif",
+      "active": true
+    },
+    {
+      "id": "br-4",
+      "name": "Carlisle",
+      "logo": "/images/Brands/carlisle-vector-logo.png",
+      "active": true
+    },
+    {
+      "id": "br-5",
+      "name": "Cooper-Atkins",
+      "logo": "/images/Brands/cooper-atkins-corporation-logo-vector.png",
+      "active": true
+    },
+    {
+      "id": "br-6",
+      "name": "Cristema",
+      "logo": "/images/Brands/cristema_blogo.avif",
+      "active": true
+    },
+    {
+      "id": "br-7",
+      "name": "Ditting",
+      "logo": "/images/Brands/ditting_b_logo.avif",
+      "active": true
+    },
+    {
+      "id": "br-8",
+      "name": "Hoteloop",
+      "logo": "/images/Brands/Hoteloop_e84bbbbd-ba12-4f37-a6e2-41c9e85ce7f6.avif",
+      "active": true
+    },
+    {
+      "id": "br-9",
+      "name": "iSi",
+      "logo": "/images/Brands/isi_blogo.avif",
+      "active": true
+    },
+    {
+      "id": "br-10",
+      "name": "Cambro",
+      "logo": "/images/Brands/logo-cambro-ed77fd713f21cf0024a9a2b571e55fffb541df36b756a5b9eee1b3a0be7d8b2c.avif",
+      "active": true
+    }
+  ],
+  "quotes": [
+    {
+      "id": "qt-1001",
+      "companyName": "Al Noor Hospitality Group",
+      "contactName": "Tariq Al Mansoori",
+      "email": "procurement@alnoorhotels.ae",
+      "phone": "+971 50 412 8890",
+      "itemsSummary": "15x Roll-Top Chafing Dish 9L, 40x Speckled Dinner Plate Set",
+      "status": "pending",
+      "notes": "Deliver to Dubai Marina property before next month.",
+      "createdAt": "2026-12-16T11:55:53.186Z"
+    },
+    {
+      "id": "qt-1002",
+      "companyName": "Roast & Crumb Café LLC",
+      "contactName": "Sara Haddad",
+      "email": "sara@roastandcrumb.ae",
+      "phone": "+971 56 778 2214",
+      "itemsSummary": "2x Dual-Group Espresso Machine Pro Barista",
+      "status": "quoted",
+      "notes": "Sent 10% bulk discount quote.",
+      "createdAt": "2026-12-17T11:55:53.186Z"
+    }
+  ],
+  "content": {
+    "promoCodes": [
+      {
+        "id": "new-customers",
+        "label": "NEW CUSTOMERS",
+        "title": "10% OFF FIRST ORDER",
+        "code": "WELCOME10",
+        "active": true
+      },
+      {
+        "id": "bulk-offer",
+        "label": "BULK ORDER OFFER",
+        "title": "5% OFF ABOVE AED 500",
+        "code": "HORECA5",
+        "active": true
+      }
+    ],
+    "stats": {
+      "staff": "30+",
+      "warehouseSqFt": "25,000",
+      "showroomSqFt": "5,000",
+      "productsInStock": "50,000+",
+      "hotelsServed": "50+",
+      "restaurantsServed": "500+"
+    }
+  },
+  "orders": [
+    {
+      "id": "ORD-2041",
+      "customerName": "Jumeirah Palm Resort",
+      "email": "purchasing@jumeirahpalm.ae",
+      "itemsCount": 14,
+      "totalAed": 12480,
+      "status": "processing",
+      "createdAt": "2026-12-18T05:55:53.237Z"
+    },
+    {
+      "id": "ORD-2040",
+      "customerName": "Marina Bay Bistro LLC",
+      "email": "ops@marinabaybistro.ae",
+      "itemsCount": 6,
+      "totalAed": 4150,
+      "status": "shipped",
+      "createdAt": "2026-12-17T11:55:53.237Z"
+    },
+    {
+      "id": "ORD-2039",
+      "customerName": "Artisan Roast Coffee Co.",
+      "email": "orders@artisanroast.ae",
+      "itemsCount": 3,
+      "totalAed": 9370,
+      "status": "delivered",
+      "createdAt": "2026-12-15T11:55:53.237Z"
+    }
+  ]
+}
