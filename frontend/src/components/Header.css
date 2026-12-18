@@ -437,7 +437,7 @@
 }
 
 @media (max-width: 820px) {
-  .top-bar-tagline {
+  .top-bar {
     display: none;
   }
 
