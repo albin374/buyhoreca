@@ -13,7 +13,7 @@ import { MAIN_CATEGORIES, HEADER_CATEGORY_ORDER } from '../data/categories';
 import { useLanguage } from '../context/useLanguage';
 import './Header.css';
 
-export default function Header() {
+export default function Header({ onNavigateHome, onSelectCategory }) {
   const { lang, toggleLanguage, t } = useLanguage();
   const [selectedCategory, setSelectedCategory] = useState('All Categories');
   const [searchQuery, setSearchQuery] = useState('');
@@ -87,7 +87,17 @@ export default function Header() {
             {mobileMenuOpen ? <X size={22} /> : <Menu size={22} />}
           </button>
 
-          <a href="#top" className="brand-logo" aria-label="BuyHoReCa.com home">
+          <a
+            href="/"
+            className="brand-logo"
+            aria-label="BuyHoReCa.com home"
+            onClick={(e) => {
+              if (onNavigateHome) {
+                e.preventDefault();
+                onNavigateHome();
+              }
+            }}
+          >
             {!logoError ? (
               <img
                 src="/images/buyhoreca-logo-header.png"
@@ -182,12 +192,17 @@ export default function Header() {
                 onMouseEnter={() => setOpenDropdown(hasSub ? item.slug : null)}
               >
                 <a
-                  href={`#${item.slug}`}
+                  href={hasSub ? `/category/${item.slug}` : `#${item.slug}`}
                   className="category-nav-link"
                   onClick={(e) => {
                     if (hasSub && mobileMenuOpen) {
                       e.preventDefault();
                       setOpenDropdown(isExpanded ? null : item.slug);
+                    } else if (hasSub && onSelectCategory) {
+                      e.preventDefault();
+                      setOpenDropdown(null);
+                      setMobileMenuOpen(false);
+                      onSelectCategory(item.slug);
                     } else {
                       setMobileMenuOpen(false);
                     }
@@ -229,9 +244,15 @@ export default function Header() {
                 {activeMegaItem.subcategories.map((sub) => (
                   <a
                     key={sub.en}
-                    href={`#${activeMegaItem.slug}-${sub.en.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`}
+                    href={`/category/${activeMegaItem.slug}`}
                     className="mega-card"
-                    onClick={() => setOpenDropdown(null)}
+                    onClick={(e) => {
+                      if (onSelectCategory) {
+                        e.preventDefault();
+                        onSelectCategory(activeMegaItem.slug);
+                      }
+                      setOpenDropdown(null);
+                    }}
                   >
                     <span className="mega-card-icon-box" aria-hidden="true">
                       <Box size={18} strokeWidth={1.9} />

@@ -29,13 +29,22 @@ const CATEGORY_ICONS = {
   10: Sparkles,
 };
 
-function CategoryCard({ category, lang }) {
+function CategoryCard({ category, lang, onSelectCategory }) {
   const [imgError, setImgError] = useState(false);
   const Icon = CATEGORY_ICONS[category.id] || Utensils;
   const displayName = lang === 'ar' ? category.nameAr : category.name;
 
   return (
-    <a href={`#${category.slug}`} className="category-card">
+    <a
+      href={`/category/${category.slug}`}
+      className="category-card"
+      onClick={(e) => {
+        if (onSelectCategory) {
+          e.preventDefault();
+          onSelectCategory(category.slug);
+        }
+      }}
+    >
       <div className="category-card-media">
         {!imgError ? (
           <img
@@ -64,7 +73,7 @@ function CategoryCard({ category, lang }) {
   );
 }
 
-export default function CategorySection() {
+export default function CategorySection({ onSelectCategory }) {
   const { lang, t } = useLanguage();
 
   return (
@@ -84,7 +93,12 @@ export default function CategorySection() {
 
       <div className="category-grid">
         {MAIN_CATEGORIES.map((category) => (
-          <CategoryCard key={category.id} category={category} lang={lang} />
+          <CategoryCard
+            key={category.id}
+            category={category}
+            lang={lang}
+            onSelectCategory={onSelectCategory}
+          />
         ))}
       </div>
     </section>

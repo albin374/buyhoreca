@@ -7,6 +7,9 @@ export const MAIN_CATEGORIES = [
     labelAr: 'مستلزمات الطاولة',
     slug: 'table-top',
     image: '/images/categories/Speckled Ceramic Dinnerware Tabletop Display.png',
+    bannerImage: '/images/Elegant Buffet Tableware Display.png',
+    description: 'Fine crockery, flatware, glassware, and tabletop presentation essentials for hotels and restaurants.',
+    descriptionAr: 'أرقى الأواني الخزفية وأدوات المائدة والزجاجيات ومستلزمات التقديم للفنادق والمطاعم.',
     subcategories: [
       { en: 'FLATWARE', ar: 'أدوات المائدة' },
       { en: 'GLASS WARE', ar: 'الأواني الزجاجية' },
@@ -23,6 +26,9 @@ export const MAIN_CATEGORIES = [
     labelAr: 'أدوات المطبخ',
     slug: 'kitchen-tool',
     image: '/images/categories/Modern Kitchen Tools Still Life.png',
+    bannerImage: '/images/Professional Kitchen Prep Station.png',
+    description: 'Commercial chef cutlery, hand tools, GN pans, polypans, and food storage containers.',
+    descriptionAr: 'سكاكين الطهاة الاحترافية والأدوات اليدوية وأحواض GN وحاويات حفظ الطعام.',
     subcategories: [
       { en: 'KITCHEN CUTLERY', ar: 'سكاكين المطبخ' },
       { en: 'KITCHEN HAND TOOL', ar: 'أدوات المطبخ اليدوية' },
@@ -40,6 +46,9 @@ export const MAIN_CATEGORIES = [
     labelAr: 'معدات المطبخ',
     slug: 'kitchen-equipments',
     image: '/images/categories/Modern Kitchen Appliance Showcase.png',
+    bannerImage: '/images/Professional Stainless Steel Kitchen Prep Station.png',
+    description: 'Heavy-duty cooking equipment, commercial refrigeration, food prep machinery, and dishwashing systems.',
+    descriptionAr: 'معدات الطهي الشاقة وأنظمة التبريد التجارية وماكينات تحضير الطعام وغسالات الأطباق.',
     subcategories: [
       { en: 'COOKING EQUIPMENT', ar: 'معدات الطهي' },
       { en: 'REFRIGERATION', ar: 'التبريد والتجميد' },
@@ -55,6 +64,9 @@ export const MAIN_CATEGORIES = [
     labelAr: 'البوفيه',
     slug: 'buffet',
     image: '/images/categories/Elegant Stainless Steel Buffet Display.png',
+    bannerImage: '/images/Luxurious Hotel Buffet Spread.png',
+    description: 'Chafing dishes, cold displays, beverage dispensers, risers, and carving stations for grand banquets.',
+    descriptionAr: 'سخانات البوفيه والعروض الباردة وموزعات المشروبات ومنصات العرض للولائم والفنادق.',
     subcategories: [
       { en: 'CHAFING DISHES & FOOD WARMERS', ar: 'سخانات البوفيه وحافظات الحرارة' },
       { en: 'COLD DISPLAYS & BOWLS', ar: 'عرض المأكولات الباردة والأوعية' },
@@ -73,6 +85,9 @@ export const MAIN_CATEGORIES = [
     labelAr: 'البيتزا',
     slug: 'pizza',
     image: '/images/categories/Artisanal Pizza Kitchen in Warm Light.png',
+    bannerImage: '/images/Artisan Pizza Bakery Kitchen.png',
+    description: 'Artisan pizza peels, baking stones, dough prep tools, cutters, and insulated delivery gear.',
+    descriptionAr: 'مجارف البيتزا الحرفية وأحجار الخبز وأدوات تحضير العجين والتقطيع والتوصيل.',
     subcategories: [
       { en: 'PIZZA PEELS', ar: 'مجارف البيتزا' },
       { en: 'BAKING SURFACES', ar: 'أسطح الخبز' },
@@ -91,6 +106,9 @@ export const MAIN_CATEGORIES = [
     labelAr: 'القهوة',
     slug: 'coffee',
     image: '/images/categories/Artisanal Coffee Bar Setup.png',
+    bannerImage: '/images/Modern Stainless Kitchen Prep Scene.png',
+    description: 'Commercial espresso machines, precision grinders, brewing gear, and specialty barista tools.',
+    descriptionAr: 'ماكينات الإسبريسو التجارية والمطاحن الدقيقة ومعدات التحضير وأدوات الباريستا المتخصصة.',
     subcategories: [
       { en: 'ESPRESSO TOOLS & ACCESSORIES', ar: 'أدوات وملحقات الإسبريسو' },
       { en: 'BREWING EQUIPMENT', ar: 'معدات تحضير القهوة' },
@@ -106,6 +124,9 @@ export const MAIN_CATEGORIES = [
     labelAr: 'المخبوزات',
     slug: 'baking',
     image: '/images/categories/Professional Baking Station with Muffins.png',
+    bannerImage: '/images/Professional Bakery Prep Counter.png',
+    description: 'Commercial bakeware, pastry molds, decorating supplies, bakery ovens, and packaging goods.',
+    descriptionAr: 'أواني وقوالب الخبز التجارية ومستلزمات تزيين الحلويات وأفران المخابز والتغليف.',
     subcategories: [
       { en: 'BAKEWARE & MOLDS', ar: 'أواني وقوالب الخبز' },
       { en: 'BAKING TOOLS & UTENSILS', ar: 'أدوات ومستلزمات الخبز' },
@@ -123,6 +144,9 @@ export const MAIN_CATEGORIES = [
     labelAr: 'الأدوات الدقيقة',
     slug: 'precision-tool',
     image: '/images/categories/Precision Tools Calibration Workbench.png',
+    bannerImage: '/images/Photorealistic Professional Kitchen Panorama.png',
+    description: 'Digital scales, probe thermometers, precision prep tools, and specialized culinary instruments.',
+    descriptionAr: 'الموازين الرقمية وموازين الحرارة وأدوات التحضير الدقيقة ومستلزمات الطهاة المتخصصة.',
     subcategories: [
       { en: 'MEASUREMENT', ar: 'أدوات القياس' },
       { en: 'CUTTING & PREP TOOL', ar: 'أدوات القص والتحضير' },
@@ -139,6 +163,9 @@ export const MAIN_CATEGORIES = [
     labelAr: 'الفنادق',
     slug: 'hotel',
     image: '/images/categories/Luxurious Modern Hotel Bedroom.png',
+    bannerImage: '/images/Hotel Amenities and Linens Display.png',
+    description: 'Luxury bed & bath linens, guest amenities, housekeeping carts, and front-office hospitality supplies.',
+    descriptionAr: 'بياضات الأسرة والحمامات الفاخرة ومستلزمات الضيافة وعربات التدبير المنزلي للفنادق.',
     subcategories: [
       { en: 'BED & BATH LINENS', ar: 'بياضات الأسرة والحمامات' },
       { en: 'AMENITIES', ar: 'مستلزمات الضيافة' },
@@ -157,6 +184,9 @@ export const MAIN_CATEGORIES = [
     labelAr: 'النظافة والتعقيم',
     slug: 'hygiene',
     image: '/images/categories/Commercial Restroom Cleaning Essentials.png',
+    bannerImage: '/images/Commercial Restroom Cleaning Essentials.png',
+    description: 'Commercial sanitizers, touchless dispensers, cleaning tools, protective gear, and washroom solutions.',
+    descriptionAr: 'المطهرات التجارية والموزعات الذكية وأدوات التنظيف ومعدات الحماية ومستلزمات المرافق.',
     subcategories: [
       { en: 'PERSONAL HYGIENE & CARE PRODUCTS', ar: 'منتجات النظافة والعناية الشخصية' },
       { en: 'SURFACE DISINFECTANTS & SANITIZERS', ar: 'مطهرات ومعقمات الأسطح' },
